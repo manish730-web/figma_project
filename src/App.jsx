@@ -55,50 +55,50 @@ function App() {
       previousItems.filter((item) => item.id !== id)
     );
   };
-  
+
   // Add To Compare
-const addToCompare = (product) => {
-  setCompareItems((previousItems) => {
-    const alreadyExists = previousItems.some(
-      (item) => item.id === product.id
+  const addToCompare = (product) => {
+    setCompareItems((previousItems) => {
+      const alreadyExists = previousItems.some(
+        (item) => item.id === product.id
+      );
+
+      if (alreadyExists) {
+        alert("Product already added!");
+        return previousItems;
+      }
+
+      if (previousItems.length >= 3) {
+        alert("You can compare only 3 products!");
+        return previousItems;
+      }
+
+      return [...previousItems, product];
+    });
+  };
+
+  // Remove From Compare
+  const removeFromCompare = (id) => {
+    setCompareItems((previousItems) =>
+      previousItems.filter((item) => item.id !== id)
     );
-
-    if (alreadyExists) {
-      alert("Product already added!");
-      return previousItems;
-    }
-
-    if (previousItems.length >= 3) {
-      alert("You can compare only 3 products!");
-      return previousItems;
-    }
-
-    return [...previousItems, product];
-  });
-};
-
-// Remove From Compare
-const removeFromCompare = (id) => {
-  setCompareItems((previousItems) =>
-    previousItems.filter((item) => item.id !== id)
-  );
-};
+  };
 
   //cart count
   const cartCount = cartItems.reduce(
     (total, item) => total + item.quantity,
     0
-    );
+  );
 
 
   return (
     <BrowserRouter>
       <Navbar cartCount={cartCount}
-       openCart={() => setCartOpen(true)}
-/>
+        openCart={() => setCartOpen(true)}
+      />
 
       <Routes>
-        <Route path="/" element={<Home addToCart={addToCart}addToCompare={addToCompare}/>} />
+        <Route path="/" element={<Home addToCart={addToCart} addToCompare={addToCompare} />} />
 
         <Route
           path="/shop"
@@ -108,7 +108,7 @@ const removeFromCompare = (id) => {
 
         <Route
           path="/product/:id"
-          element={<ProductDetails addToCart={addToCart} addToCompare={addToCompare}/>}
+          element={<ProductDetails addToCart={addToCart} addToCompare={addToCompare} />}
         />
 
         <Route
@@ -121,7 +121,7 @@ const removeFromCompare = (id) => {
             />
           }
         />
-         <Route
+        <Route
           path="/compare"
           element={
             <Compare
@@ -133,24 +133,24 @@ const removeFromCompare = (id) => {
           }
         />
         <Route
-        path="/checkout"
-        element={<Checkout cartItems={cartItems}/> }
+          path="/checkout"
+          element={<Checkout cartItems={cartItems} />}
         />
-        <Route path="/contct" element={<Contact/>}/>
-        <Route 
-        path="/blog" element={<Blog/>}/>
-  </Routes>
-<CartSidebar
-  isOpen={cartOpen}
-  closeCart={() => setCartOpen(false)}
-  cartItems={cartItems}
-  removeFromCart={removeFromCart}
-/>
+        <Route path="/contct" element={<Contact />} />
+        <Route
+          path="/blog" element={<Blog />} />
+      </Routes>
+      <CartSidebar
+        isOpen={cartOpen}
+        closeCart={() => setCartOpen(false)}
+        cartItems={cartItems}
+        removeFromCart={removeFromCart}
+      />
       <Footer />
     </BrowserRouter>
   );
 }
-   
-   
+
+
 
 export default App;

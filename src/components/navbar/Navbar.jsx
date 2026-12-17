@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 
 import {
-  FaUser,
-  FaSearch,
-  FaHeart,
-  FaShoppingCart,
-  FaBars,
-  FaTimes,
-} from "react-icons/fa";
+  User,
+  Search,
+  Heart,
+  ShoppingCart,
+  Menu,
+  X,
+} from "lucide-react";
 
 import logo from "../../assets/icons/Meubel House_Logos-05.png";
 
@@ -40,7 +40,7 @@ function Navbar({ cartCount = 0, openCart }) {
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
           >
-            {menuOpen ? <FaTimes /> : <FaBars />}
+            {menuOpen ? <X /> : <Menu />}
           </button>
 
           {/* Navigation Links */}
@@ -105,15 +105,15 @@ function Navbar({ cartCount = 0, openCart }) {
             <div className="furniro-icons">
 
               <button type="button" className="icon-btn" aria-label="Account">
-                <FaUser />
+                <User />
               </button>
 
               <button type="button" className="icon-btn" aria-label="Search">
-                <FaSearch />
+                <Search />
               </button>
 
               <button type="button" className="icon-btn" aria-label="Wishlist">
-                <FaHeart />
+                <Heart />
               </button>
 
                 <button
@@ -123,7 +123,7 @@ function Navbar({ cartCount = 0, openCart }) {
                   aria-label="Open shopping cart"
                 >
 
-                  <FaShoppingCart />
+                  <ShoppingCart />
 
                   {cartCount > 0 && (
                     <span className="cart-count">{cartCount} </span>)}</button>
