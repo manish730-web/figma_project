@@ -1,0 +1,250 @@
+/* =========================
+   FURNIRO FOOTER
+========================= */
+
+.furniro-footer {
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 1px solid #d9d9d9;
+  padding: 65px 0 25px;
+}
+
+.furniro-footer .container {
+  max-width: 1440px;
+  padding: 0 5%;
+}
+
+/* =========================
+   FOOTER MAIN
+========================= */
+
+.footer-main {
+  padding-bottom: 45px;
+}
+
+/* Company */
+
+.footer-logo {
+  color: #000000;
+  font-family: "Montserrat", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 45px;
+}
+
+.footer-address {
+  color: #9f9f9f;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* =========================
+   FOOTER COLUMNS
+========================= */
+
+.footer-column h4,
+.footer-newsletter h4 {
+  color: #9f9f9f;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 45px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 28px;
+}
+
+.footer-column ul li a {
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #b88e2f;
+}
+
+/* =========================
+   NEWSLETTER
+========================= */
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.newsletter-form input {
+  width: 65%;
+  min-width: 0;
+  padding: 8px 0;
+
+  border: none;
+  border-bottom: 1px solid #000000;
+  outline: none;
+
+  color: #333333;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+}
+
+.newsletter-form input::placeholder {
+  color: #9f9f9f;
+}
+
+.newsletter-form button {
+  padding: 8px 0;
+
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #000000;
+
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  color: #b88e2f;
+  border-color: #b88e2f;
+}
+
+/* =========================
+   SOCIAL MEDIA
+========================= */
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.footer-social a {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #f4f5f7;
+  color: #333333;
+
+  border-radius: 50%;
+  font-size: 14px;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.footer-social a:hover {
+  background-color: #b88e2f;
+  color: #ffffff;
+}
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bottom {
+  border-top: 1px solid #d9d9d9;
+  padding-top: 25px;
+}
+
+.footer-bottom p {
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+
+  .furniro-footer {
+    padding-top: 50px;
+  }
+
+  .footer-main {
+    row-gap: 40px;
+  }
+
+  .footer-logo {
+    margin-bottom: 25px;
+  }
+
+  .footer-column h4,
+  .footer-newsletter h4 {
+    margin-bottom: 25px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .furniro-footer {
+    padding: 40px 0 20px;
+  }
+
+  .furniro-footer .container {
+    padding: 0 20px;
+  }
+
+  .footer-main {
+    row-gap: 35px;
+  }
+
+  .footer-logo {
+    font-size: 28px;
+  }
+
+  .footer-address {
+    font-size: 13px;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 18px;
+  }
+
+  .footer-column ul li a {
+    font-size: 13px;
+  }
+
+  .newsletter-form {
+    flex-wrap: wrap;
+  }
+
+  .newsletter-form input {
+    width: 60%;
+  }
+
+  .footer-bottom {
+    margin-top: 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+
+}

@@ -1,0 +1,184 @@
+/* Banner */
+
+.blog-banner {
+  /* height: 316px;
+  position: relative;
+  overflow: hidden;
+  background: #f9f1e7; */
+   height: 316px;
+  background:
+    linear-gradient(rgba(255,255,255,0.48), rgba(255,255,255,0.48)),
+    url("../../assets/Gallery/shopbg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.blog-banner-icon {
+  font-size: 35px;
+  color: #b88e2f;
+}
+
+
+/* Blog Section */
+
+.blog-section {
+  min-height: 600px;
+}
+
+
+/* Blog Images */
+
+.blog-post-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.blog-post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Blog Details */
+
+.blog-meta {
+  color: #656565;
+}
+
+.blog-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.blog-description {
+  color: #656565;
+  line-height: 1.7;
+}
+
+
+/* Read More */
+
+.read-more-btn {
+  border: none;
+  border-bottom: 1px solid #333;
+  background: transparent;
+  padding: 0 0 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.read-more-btn:hover {
+  color: #7a5900;
+  border-color: #7a5900;
+}
+
+
+/* Sidebar Search */
+
+.blog-search {
+  height: 54px;
+  border: 1px solid #9f9f9f;
+  border-radius: 10px;
+}
+
+.blog-search-input {
+  border: none;
+  background: transparent;
+  box-shadow: none !important;
+}
+
+.blog-search svg {
+  font-size: 18px;
+}
+
+
+/* Categories */
+
+.blog-category {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: #656565;
+  font-size: 16px;
+}
+
+.blog-category.active {
+  color: #7a5900;
+  font-weight: 600;
+}
+
+
+/* Recent Posts */
+
+.recent-post-image {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.recent-post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recent-post-date {
+  color: #656565;
+  font-size: 12px;
+}
+
+
+/* Pagination */
+
+.page-btn {
+  min-width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 10px;
+  background: #f9f1e7;
+  color: #333;
+  font-weight: 500;
+}
+
+.page-btn.active {
+  background: #b88e2f;
+  color: white;
+}
+
+.page-btn:hover:not(.active) {
+  background: #fff3e3;
+}
+
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .blog-banner {
+    height: 250px;
+  }
+
+  .blog-sidebar {
+    padding-left: 0;
+  }
+
+  .page-btn {
+    min-width: 45px;
+    height: 45px;
+  }
+
+}

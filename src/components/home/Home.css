@@ -1,0 +1,177 @@
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  width: 100%;
+  min-height: 716px;
+
+  background-image: url("../../assets/image/homepage_background.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  display: flex;
+  align-items: center;
+}
+
+/* Bootstrap Container */
+
+.hero-section .container {
+  max-width: 1440px;
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  width: 100%;
+  min-height: 443px;
+
+  padding: 55px 40px;
+
+  background-color: #fff3e3;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+  color: #333333;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  margin-bottom: 10px;
+}
+
+/* Heading */
+
+.hero-content h1 {
+  color: #b88e2f;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.25;
+
+  margin-bottom: 15px;
+}
+
+/* Description */
+
+.hero-content p {
+  color: #333333;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+
+  max-width: 550px;
+  margin-bottom: 35px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.hero-button {
+  width: 222px;
+  height: 74px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #b88e2f;
+  color: #ffffff;
+   text-decoration: none !important;
+
+  border: none;
+  border-radius: 0;
+
+
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #967322;
+  color: #ffffff;
+  text-decoration: none !important;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+  .hero-section {
+    min-height: 600px;
+  }
+
+  .hero-content {
+    min-height: 400px;
+    padding: 40px 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .hero-section {
+    min-height: 550px;
+    padding: 30px 0;
+  }
+
+  .hero-content {
+    min-height: 350px;
+    padding: 30px 22px;
+  }
+
+  .hero-subtitle {
+    font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .hero-button {
+    width: 170px;
+    height: 58px;
+    font-size: 14px;
+  }
+}

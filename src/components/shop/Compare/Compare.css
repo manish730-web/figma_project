@@ -1,0 +1,238 @@
+.compare-page {
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Banner */
+
+
+.compare-banner {
+  height: 250px;
+  background: #f9f1e7;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page-banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: blur(2px);
+  transform: scale(1.03);
+  z-index: 0;
+}
+
+.page-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.48);
+  z-index: 1;
+}
+
+.compare-banner h1,
+.compare-banner p {
+  position: relative;
+  z-index: 2;
+  color: #333;
+}
+
+.compare-banner h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.compare-banner p {
+  font-size: 15px;
+}
+
+.compare-banner span {
+  color: #b88e2f;
+  margin: 0 8px;
+}
+/* Main Section */
+
+.compare-container {
+  padding-top: 70px;
+  padding-bottom: 80px;
+}
+
+.compare-container h3 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.compare-container p {
+  color: #656565;
+  font-size: 14px;
+}
+
+/* Product Cards */
+
+.compare-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.compare-product-card,
+.add-compare-card {
+  width: 200px;
+  min-height: 230px;
+  padding: 15px;
+  background: #f9f1e7;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.compare-product-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.compare-product-card h5,
+.add-compare-card h5 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.compare-product-card h6 {
+  color: #b88e2f;
+  font-weight: 600;
+}
+
+.remove-compare {
+  position: absolute;
+  right: 8px;
+  top: 5px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Add Product */
+
+.add-compare-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.add-compare-card select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.add-compare-card button {
+  background: #b88e2f;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Comparison Table */
+
+.comparison-table-wrapper {
+  margin-top: 60px;
+}
+
+.comparison-table-wrapper h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+.spec-group {
+  margin-bottom: 35px;
+}
+
+.spec-group h3 {
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.spec-row,
+.compare-cart-row {
+  display: grid;
+  grid-template-columns: 200px repeat(3, minmax(150px, 1fr));
+  border-bottom: 1px solid #eee;
+}
+
+.spec-label,
+.spec-value {
+  padding: 18px 12px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.spec-label {
+  font-weight: 500;
+}
+
+.spec-value {
+  color: #656565;
+}
+
+/* Add To Cart */
+
+.compare-cart-row {
+  align-items: center;
+  background: #ffffff;
+}
+
+.compare-cart-btn {
+  background: #b88e2f;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.compare-cart-btn:hover,
+.add-compare-card button:hover {
+  background: #7a5900;
+}
+
+/* Empty State */
+
+.empty-compare {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f1e7;
+  border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .compare-products {
+    justify-content: center;
+  }
+
+  .comparison-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .spec-row,
+  .compare-cart-row {
+    min-width: 700px;
+  }
+}

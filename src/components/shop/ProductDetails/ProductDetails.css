@@ -1,0 +1,255 @@
+/* Product Gallery */
+
+.product-gallery {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.main-product-image {
+  width: 80%;
+  height: 500px;
+  background: #f9f1e7;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.thumbnail-images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.thumbnail-images img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  background: #f9f1e7;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  padding: 5px;
+  transition: 0.3s ease;
+}
+
+.thumbnail-images img:hover,
+.thumbnail-images img.active {
+  border-color: #b88e2f;
+}
+.product-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 25px 8%;
+  background-color: #f9f1e7;
+  font-size: 16px;
+  color: #9f9f9f;
+}
+
+.product-breadcrumb span {
+  color: #9f9f9f;
+}
+
+.product-breadcrumb strong {
+  color: #333333;
+  font-weight: 500;
+}
+
+.product-breadcrumb span:nth-child(even) {
+  color: #333333;
+}
+
+/* Product Info */
+
+.product-info {
+  padding: 10px 20px;
+}
+
+.product-info h2 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #333;
+}
+
+.product-price {
+  color: #9f9f9f;
+  margin: 15px 0;
+  font-size: 24px;
+}
+
+.product-rating {
+  color: #ffc700;
+  margin-bottom: 20px;
+}
+
+.product-rating span {
+  color: #9f9f9f;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.product-description {
+  color: #656565;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Product Options */
+
+.product-option {
+  margin-bottom: 20px;
+}
+
+.product-option p {
+  color: #9f9f9f;
+  margin-bottom: 10px;
+}
+
+.product-option button {
+  border: none;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.product-option button:not(.color-button) {
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+  background: #f9f1e7;
+}
+
+.product-option button.active-size {
+  background: #b88e2f;
+  color: white;
+}
+
+.product-option .color-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: white;
+  border: 2px solid transparent;
+}
+
+.product-option .color-button:hover {
+  outline: 2px solid #b88e2f;
+}
+
+/* Product Actions */
+
+.product-actions {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+   width: 100%;
+}
+
+.quantity-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 120px;
+  border: 1px solid #9f9f9f;
+  border-radius: 10px;
+  padding: 12px;
+  gap: 20px;
+}
+
+.quantity-box button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.quantity-box button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.add-cart-btn,
+.compare-btn {
+   display: inline-block !important;
+  background-color: #ffffff !important;
+  color: #333333 !important;
+  border: 1px solid #333333 !important;
+  border-radius: 10px;
+  min-width: 140px !important;
+  min-height: 48px !important;
+  padding: 12px 25px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 999 !important;
+}
+
+.add-cart-btn:hover,
+.compare-btn:hover {
+    background-color: #b88e2f !important;
+  color: #ffffff !important;
+  border-color: #b88e2f !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Product Meta */
+
+.product-meta {
+  color: #9f9f9f;
+  margin-top: 25px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .main-product-image {
+    height: 420px;
+  }
+
+  .product-info {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-gallery {
+    flex-direction: column;
+  }
+
+  .main-product-image {
+    width: 100%;
+    height: 350px;
+  }
+
+  .thumbnail-images {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .thumbnail-images img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .product-info h2 {
+    font-size: 26px;
+  }
+}

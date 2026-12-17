@@ -1,0 +1,117 @@
+/* Banner */
+
+.page-banner {
+  height: 316px;
+  position: relative;
+  overflow: hidden;
+  background: #f9f1e7;
+}
+
+.page-banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(2px);
+  transform: scale(1.03);
+}
+
+.page-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.contact-banner-icon {
+  font-size: 35px;
+  color: #b88e2f;
+}
+
+/* Contact Section */
+
+.contact-section {
+  max-width: 1040px;
+}
+
+.contact-heading {
+  max-width: 640px;
+}
+
+.contact-heading h2 {
+  font-size: 36px;
+  color: #333;
+}
+
+.contact-heading p {
+  color: #656565;
+}
+
+/* Contact Information */
+
+.contact-info-icon {
+  font-size: 26px;
+  color: #333;
+}
+
+.contact-info-text {
+  max-width: 220px;
+}
+
+/* Form */
+
+.contact-input {
+  height: 64px;
+  border: 1px solid #9f9f9f;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+.contact-textarea {
+  min-height: 120px;
+  border: 1px solid #9f9f9f;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  border-color: #b88e2f;
+  box-shadow: 0 0 0 3px rgba(184, 142, 47, 0.15);
+}
+
+/* Submit Button */
+
+.btn-contact-submit {
+  background: #b88e2f;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 14px 80px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.btn-contact-submit:hover {
+  background: #7a5900;
+  color: #fff;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .page-banner {
+    height: 250px;
+  }
+
+  .contact-heading h2 {
+    font-size: 28px;
+  }
+
+  .btn-contact-submit {
+    width: 100%;
+  }
+}

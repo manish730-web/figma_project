@@ -1,0 +1,48 @@
+.benefits-section {
+  background-color: #faf3ea;
+  padding: 60px 0;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 100%;
+}
+
+.benefit-icon {
+  font-size: 42px;
+  color: #242424;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.benefit-content h5 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #242424;
+}
+
+.benefit-content p {
+  font-size: 15px;
+  color: #898989;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .benefit-item {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .benefits-section {
+    padding: 40px 0;
+  }
+
+  .benefit-item {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,133 @@
+/* =========================
+   BROWSE RANGE SECTION
+========================= */
+
+.browse-range-section {
+  width: 100%;
+  padding: 55px 0 65px;
+  background-color: #ffffff;
+}
+
+.browse-range-section .container {
+  max-width: 1200px;
+}
+
+/* Section Heading */
+
+.browse-heading {
+  margin-bottom: 45px;
+}
+
+.browse-heading h2 {
+  color: #333333;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.browse-heading p {
+  color: #666666;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  margin-bottom: 0;
+}
+
+/* Category Row */
+
+.browse-category-row {
+  row-gap: 30px;
+}
+
+/* Category Card */
+
+.browse-category-card {
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Category Image */
+
+.browse-category-image {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.browse-category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.browse-category-card:hover .browse-category-image img {
+  transform: scale(1.04);
+}
+
+/* Category Title */
+
+.browse-category-card h3 {
+  color: #333333;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+
+  .browse-category-image {
+    height: 350px;
+  }
+
+  .browse-category-card h3 {
+    font-size: 21px;
+  }
+
+}
+
+@media (max-width: 767px) {
+
+  .browse-range-section {
+    padding: 40px 0;
+  }
+
+  .browse-heading h2 {
+    font-size: 27px;
+  }
+
+  .browse-heading p {
+    font-size: 15px;
+  }
+
+  .browse-category-image {
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .browse-heading {
+    margin-bottom: 30px;
+  }
+
+  .browse-category-image {
+    height: 350px;
+  }
+
+  .browse-category-card h3 {
+    font-size: 20px;
+    margin-top: 15px;
+  }
+
+}
